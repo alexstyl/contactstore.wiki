@@ -41,3 +41,16 @@ The following example launches the conversation of a contact on WhatsApp:
                         startActivity(intent)
                     }
 ```
+
+
+## Common account types
+
+| App name | Account Type | 
+| --- | --- | 
+| WhatsApp | `com.whatsapp` | 
+| Telegram | `org.telegram.messenger` | 
+| Signal | `org.thoughtcrime.securesms` | 
+| Viber | `com.viber.voip` | 
+| Kik | `kik.android` | 
+| Duo | `com.google.android.apps.tachyon` | 
+| Threema | `ch.threema.app` | 
