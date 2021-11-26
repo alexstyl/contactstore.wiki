@@ -1,4 +1,4 @@
-You can use ContactStore to retrieve any information that is linked to any contact of the device. Such information could be phone numbers, e-mails, postal addresses and others. 
+You can use Contact Store to retrieve any information that is linked to any contact of the device. Such information could be phone numbers, e-mails, postal addresses and others. 
 
 ## Contact Columns
 
@@ -20,6 +20,8 @@ store.fetchContacts()
     }
 ```
 
+### Querying standard columns
+
 You can receive more information about each contact by specifying the columns you need. The example below queries the structured names and phones of all contacts of the device:
 
 ```kotlin
@@ -39,3 +41,45 @@ store.fetchContacts(
 
     }
 ```
+
+## Contact Lookup
+
+There are multiple ways to lookup contacts using contact store. The `ContactStore#fetchContacts()` function receives a [ContactPredicate](https://github.com/alexstyl/contactstore/blob/main/library/src/main/java/com/alexstyl/contactstore/ContactPredicate.kt).
+
+Any contact matching the predicate will be returned. 
+
+Fetching all details of a specific contact (i.e for a Contact Details screen) might look like this:
+
+```kotlin
+val store = ContactStore.newInstance(application)
+
+store.fetchContacts(
+    predicate = ContactLookup(
+        inContactIds = listOf(contactId)
+    ),
+    columnsToFetch = listOf(
+        ContactColumn.Phones,
+        ContactColumn.Mails,
+        ContactColumn.Note,
+        ContactColumn.Events,
+        ContactColumn.PostalAddresses,
+        ContactColumn.Image,
+        ContactColumn.Names,
+        ContactColumn.Nickname,
+        ContactColumn.WebAddresses,
+        ContactColumn.Organization,
+        ContactColumn.GroupMemberships
+    )
+)
+    .collect { contacts ->
+        val contact = contacts.firstOrNull()
+        if (contact == null) {
+            // Contact not found
+        } else {
+            // Update your screen using contact
+        }
+    }
+
+```
+
+You are not limited by looking up contacts by IDs. Other provided predicates allow you to query for contact's names, phones numbers and emails.
