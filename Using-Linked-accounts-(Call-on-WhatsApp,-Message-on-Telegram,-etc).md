@@ -6,15 +6,15 @@ Similar to fetching a contact's details, you need to provide the `ContactColumn#
 
 ```kotlin
 contactStore.fetchContacts(
-        predicate = ContactLookup(listOf(contactId)),
-        columnsToFetch = listOf(
-            LinkedAccountValues("com.whatsapp")
-        )
+    predicate = ContactLookup(listOf(contactId)),
+    columnsToFetch = listOf(
+        LinkedAccountValues("com.whatsapp")
+    )
 ).collect { 
-        val contact = it.firstOrNull()
-        if (contact!=null){
-            // access the details using contact.linkedAccountValues
-        }
+    val contact = it.firstOrNull()
+    if (contact != null){
+        // access the details using contact.linkedAccountValues
+    }
 }
 ```
 
