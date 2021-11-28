@@ -5,17 +5,17 @@ You can use Contact Store to fetch information about a contact's linked accounts
 Similar to fetching a contact's details, you need to provide the `ContactColumn#LinkedAccountValues` with the account type of the account you want to query while using the store. Here is an example of fetching a contact's WhatsApp details:
 
 ```kotlin
-        contactStore.fetchContacts(
-                predicate = ContactLookup(listOf(contactId)),
-                columnsToFetch = listOf(
-                    LinkedAccountValues("com.whatsapp")
-                )
-            ).collect { 
-                  val contact = it.firstOrNull()
-                  if (contact!=null){
-                     // access the details using contact.linkedAccountValues
-                  }
-            }
+contactStore.fetchContacts(
+        predicate = ContactLookup(listOf(contactId)),
+        columnsToFetch = listOf(
+            LinkedAccountValues("com.whatsapp")
+        )
+).collect { 
+        val contact = it.firstOrNull()
+        if (contact!=null){
+            // access the details using contact.linkedAccountValues
+        }
+}
 ```
 
 The above sample asumes that the device owner has the WhatsApp app installed and logged in. If WhatsApp is not installed, then the emitted value will be empty.
@@ -29,17 +29,17 @@ When you hold a refence to a contact with its LinkedAccountValues queried, use t
 The following example launches the conversation of a contact on WhatsApp:
 
 ```kotlin
-                    val linkedAccountValue = contact.linkedAccountValues.firstOrNull {
-                        it.mimetype == "vnd.android.cursor.item/vnd.com.whatsapp.profile"
-                    }
-                    if (linkedAccountValue != null) {
-                        val intent = Intent(
-                            Intent.ACTION_VIEW, ContentUris.withAppendedId(
-                                ContactsContract.Data.CONTENT_URI, linkedAccountValue.id
-                            )
-                        )
-                        startActivity(intent)
-                    }
+val linkedAccountValue = contact.linkedAccountValues.firstOrNull {
+    it.mimetype == "vnd.android.cursor.item/vnd.com.whatsapp.profile"
+}
+if (linkedAccountValue != null) {
+    val intent = Intent(
+        Intent.ACTION_VIEW, ContentUris.withAppendedId(
+            ContactsContract.Data.CONTENT_URI, linkedAccountValue.id
+        )
+    )
+    startActivity(intent)
+}
 ```
 
 
