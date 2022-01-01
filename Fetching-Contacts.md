@@ -46,20 +46,20 @@ All the columns of the original contacts API are available:
 
 | CommonDataKinds | ContactColumn | Contact's field(s) populated |
 | --- | --- | --- | 
-| Phone | Phones | phones |
-| Email | Mails | mails |
-| Event | Events | events |
-| GroupMembership | GroupMembership | groups |
-| Note | Note | note |
-| StructuredPostal | PostalAddresses | postalAddresses |
-| Photo | Image | imageData |
-| StructuredName | Names | prefix, firstName, middleName, lastName, suffix, phoneticFirstName, phoneticMiddleName, phoneticLastName |
-| SipAddress | SipAddresses | sipAddresses |
-| Relation | Relations | relations |
-| Organization | Organization | organization, jobTitle |
-| Nickname | Nickname | nickname |
-| Im | ImAddresses | imAddresses |
-| Website | WebAddresses | webAddresses |
+| [Phone](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.Phone) | Phones | phones |
+| [Email](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.Email) | Mails | mails |
+| [Event](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.Event) | Events | events |
+| [GroupMembership](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.GroupMembership) | GroupMembership | groups |
+| [Note](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.Note) | Note | note |
+| [StructuredPostal](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.StructuredPostal) | PostalAddresses | postalAddresses |
+| [Photo](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.Photo) | Image | imageData |
+| [StructuredName](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.StructuredName) | Names | prefix, firstName, middleName, lastName, suffix, phoneticFirstName, phoneticMiddleName, phoneticLastName |
+| [SipAddresses](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.SipAddress) | SipAddresses | sipAddresses |
+| [Relations](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.Relation) | Relations | relations |
+| [Organization](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.Organization) | Organization | organization, jobTitle |
+| [Nickname](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.Nickname) | Nickname | nickname |
+| [ImAddresses](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.Im) | ImAddresses | imAddresses |
+| [WebAddresses](https://developer.android.com/reference/android/provider/ContactsContract.CommonDataKinds.Website) | WebAddresses | webAddresses |
 
 
 ## Contact Lookup
