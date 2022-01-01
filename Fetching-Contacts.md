@@ -20,7 +20,7 @@ store.fetchContacts()
     }
 ```
 
-### Querying standard columns
+### Querying standard columns
 
 You can receive more information about each contact by specifying the columns you need. The example below queries the structured names and phones of all contacts of the device:
 
@@ -41,6 +41,24 @@ store.fetchContacts(
 
     }
 ```
+
+All the columns of the original contacts API are available:
+
+| CommonDataKinds | ContactColumn | Contact's field(s) populated |
+| --- | --- | --- | 
+| Phone | Phones | phones |
+| Email | Mails | mails |
+| Event | Events | events |
+| GroupMembership | GroupMembership | groups |
+| Note | Note | note |
+| StructuredPostal | PostalAddresses | postalAddresses |
+| Image | Image | imageData |
+| StructuredName | Names | prefix, firstName, middleName, lastName, suffix, phoneticFirstName, phoneticMiddleName, phoneticLastName |
+| SipAddress | SipAddresses | sipAddresses |
+| Relation | Relations | relations |
+| Organization | Organization | organization, jobTitle |
+| Nickname | Nickname | nickname |
+
 
 ## Contact Lookup
 
