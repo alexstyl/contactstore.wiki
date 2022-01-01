@@ -52,12 +52,14 @@ All the columns of the original contacts API are available:
 | GroupMembership | GroupMembership | groups |
 | Note | Note | note |
 | StructuredPostal | PostalAddresses | postalAddresses |
-| Image | Image | imageData |
+| Photo | Image | imageData |
 | StructuredName | Names | prefix, firstName, middleName, lastName, suffix, phoneticFirstName, phoneticMiddleName, phoneticLastName |
 | SipAddress | SipAddresses | sipAddresses |
 | Relation | Relations | relations |
 | Organization | Organization | organization, jobTitle |
 | Nickname | Nickname | nickname |
+| Im | ImAddresses | imAddresses |
+| Website | WebAddresses | webAddresses |
 
 
 ## Contact Lookup
