@@ -9,6 +9,7 @@ ossrhUsername=
 ossrhPassword=
 signing.keyId=
 signing.key=
+signing.password=
 ```
 
 and you are set. You can try running the sample app and everything should work. If not, [open a new issue](https://github.com/alexstyl/contactstore/issues/new)
